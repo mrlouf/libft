@@ -6,7 +6,7 @@
 /*   By: nicolas <nicolas@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/09/18 14:09:31 by nponchon          #+#    #+#             */
-/*   Updated: 2026/05/26 10:45:39 by nicolas          ###   ########.fr       */
+/*   Updated: 2026/06/29 11:35:03 by nicolas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,22 +31,5 @@ char	*ft_strjoin(char *s1, char const *s2)
 	while (s2[j])
 		new[i++] = s2[j++];
 	new[i] = '\0';
-	free(s1);
 	return (new);
 }
-
-/*
-int	main(int ac, char **av)
-{
-	char	*s;
-
-	if (ac == 3)
-	{
-		printf("s1 = %s\n", av[1]);
-		printf("s2 = %s\n", av[2]);
-		s = ft_strjoin(av[1], av[2]);
-		printf("%s\n", s);
-		free(s);
-	}
-	return (0);
-}*/
